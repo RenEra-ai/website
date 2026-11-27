@@ -205,12 +205,12 @@ def milestone_parent_issue_number(milestone: dict) -> int | None:
     return None
 
 
-def normalize_milestone(m: dict) -> dict:
+def normalize_milestone(m: dict, refs: dict[int, dict] | None = None) -> dict:
     out = {k: m[k] for k in MILESTONE_FIELD_ORDER if k in m}
     extras = {k: v for k, v in m.items() if k not in MILESTONE_FIELD_ORDER}
     out.update(extras)
     items = [normalize_item(it) for it in out.get("items", [])]
-    items.sort(key=item_sort_key)
+    items.sort(key=lambda it: planned_sort_key(it, refs or {}))
     out["items"] = items
     return out
 
@@ -248,6 +248,18 @@ def item_sort_key(item: dict) -> tuple[int, int, str, int]:
     if m:
         return (2, 0, m.group(1), 0)
     return (3, 0, "", int(item.get("n") or 0))
+
+
+def planned_sort_key(item: dict, refs: dict[int, dict]) -> tuple:
+    """Parent first, then Done items by title number, then open items in
+    planned execution order (project Start date), undated open items last."""
+    base = item_sort_key(item)
+    if base[0] == 0:
+        return (0, "", base)
+    if item.get("status") == "Done":
+        return (1, "", base)
+    start = (refs.get(item.get("n")) or {}).get("start") or "9999-99-99"
+    return (2, start, base)
 
 
 def sync_item_fields(sub: dict, gh: dict, mid: str, migrating: bool, changes: list[str]) -> None:
@@ -498,7 +510,7 @@ def sync_roadmap(
         changes.append(f"schema_version -> {ROADMAP_SCHEMA_VERSION}")
 
     # 5. Normalize field order for clean diffs.
-    roadmap["milestones"] = [normalize_milestone(m) for m in active_milestones]
+    roadmap["milestones"] = [normalize_milestone(m, project_by_issue) for m in active_milestones]
 
     return len(changes), changes
 
