@@ -781,14 +781,14 @@
           "status": "Done"
         },
         {
-          "n": 162,
-          "title": "Recipe input gate (unblocked — do before #159 starts) — wrap/plain validator ban falsely rejects twelve ordinary annotation families",
+          "n": 197,
+          "title": "M12.27 — Decision operands on process-property ids never resolve: emit the process-parameter form or refuse them",
           "status": "Done"
         },
         {
-          "n": 197,
-          "title": "M12.27 — Decision operands on process-property ids never resolve: emit the process-parameter form or refuse them",
-          "status": "Todo"
+          "n": 162,
+          "title": "Recipe input gate (unblocked — do before #159 starts) — wrap/plain validator ban falsely rejects twelve ordinary annotation families",
+          "status": "Done"
         },
         {
           "n": 201,
