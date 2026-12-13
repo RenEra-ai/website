@@ -793,7 +793,7 @@
         {
           "n": 201,
           "title": "Unknown stored or raw-XML output profiles should not satisfy downstream profile requirements",
-          "status": "Todo"
+          "status": "Done"
         },
         {
           "n": 185,
