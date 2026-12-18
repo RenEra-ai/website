@@ -721,16 +721,6 @@
           "status": "Done"
         },
         {
-          "n": 165,
-          "title": "M12.13 follow-up — invert golden-corpus authority so tests consume the registry",
-          "status": "Done"
-        },
-        {
-          "n": 164,
-          "title": "M12.13 follow-up (do after #160 lands, before M12 close) — scratch removal proof uses two racing observations",
-          "status": "Done"
-        },
-        {
           "n": 151,
           "title": "M12.14 — Neutral extraction, parity oracle, and reachability freeze for flow_sequence",
           "status": "Done"
@@ -771,8 +761,8 @@
           "status": "Done"
         },
         {
-          "n": 187,
-          "title": "M12.24 follow-up: a child's cache contents cross a process call as no proved profile (after #186, before #159)",
+          "n": 184,
+          "title": "M12.24 — ProcessIR native document-sequence composition and non-returning staged workflows (bridge A; after #158, before #159)",
           "status": "Done"
         },
         {
@@ -787,12 +777,52 @@
         },
         {
           "n": 162,
-          "title": "Recipe input gate (unblocked — do before #159 starts) — wrap/plain validator ban falsely rejects twelve ordinary annotation families",
+          "title": "M12.28 — Recipe input gate (unblocked — do before #159 starts) — wrap/plain validator ban falsely rejects twelve ordinary annotation families",
           "status": "Done"
         },
         {
           "n": 201,
-          "title": "Unknown stored or raw-XML output profiles should not satisfy downstream profile requirements",
+          "title": "M12.30 — Unknown stored or raw-XML output profiles should not satisfy downstream profile requirements",
+          "status": "Done"
+        },
+        {
+          "n": 164,
+          "title": "M12.41 — M12.13 follow-up (do after #160 lands, before M12 close) — scratch removal proof uses two racing observations",
+          "status": "Done"
+        },
+        {
+          "n": 165,
+          "title": "M12.42 — M12.13 follow-up — invert golden-corpus authority so tests consume the registry",
+          "status": "Done"
+        },
+        {
+          "n": 171,
+          "title": "M12.43 — M12.13 follow-up — gate cannot run on a scratch branch: no non-PR trigger (push: scratch/** + ci --base)",
+          "status": "Done"
+        },
+        {
+          "n": 172,
+          "title": "M12.44 — M12.13 follow-up — required-status viability and the [skip ci] hole are undecided pending a measured ruleset experiment",
+          "status": "Done"
+        },
+        {
+          "n": 173,
+          "title": "M12.45 — M12.13 follow-up — audit-record self-checks: per-ledger coverage witness and archive-scanner fixtures",
+          "status": "Done"
+        },
+        {
+          "n": 174,
+          "title": "M12.46 — M12 follow-up — extend the golden-corpus state-sharing guard to the production boundary",
+          "status": "Done"
+        },
+        {
+          "n": 186,
+          "title": "M12.47 — M12.24 follow-up: entry-document and later-leg property reads across a process call (after #184, before #159)",
+          "status": "Done"
+        },
+        {
+          "n": 187,
+          "title": "M12.48 — M12.24 follow-up: a child's cache contents cross a process call as no proved profile (after #186, before #159)",
           "status": "Done"
         },
         {
@@ -802,12 +832,12 @@
         },
         {
           "n": 200,
-          "title": "Raw build_integration plan reports a clean step for a process unit the canonical compile refuses",
+          "title": "M12.29 — Raw build_integration plan reports a clean step for a process unit the canonical compile refuses",
           "status": "Todo"
         },
         {
           "n": 163,
-          "title": "M12.12 follow-up (do after #159 lands, before #160 starts) — bounded scope-model limits deferred from #149",
+          "title": "M12.40 — M12.12 follow-up (do after #159 lands, before #160 starts) — bounded scope-model limits deferred from #149",
           "status": "Todo"
         },
         {
@@ -818,6 +848,51 @@
         {
           "n": 147,
           "title": "M12.23 — Post-deletion documentation, examples, capability matrix, and live QA closeout",
+          "status": "Todo"
+        },
+        {
+          "n": 202,
+          "title": "M12.31 — Endpoint source/target connections are not checked against their operation's connector family",
+          "status": "Todo"
+        },
+        {
+          "n": 203,
+          "title": "M12.32 — Whitespace in a component type or key reaches an uncoded ValidationError from plan and compile",
+          "status": "Todo"
+        },
+        {
+          "n": 204,
+          "title": "M12.33 — Census evidence ownership: replace prose citations with structured registry and capture references",
+          "status": "Todo"
+        },
+        {
+          "n": 205,
+          "title": "M12.34 — Missing-fact connector identity refusals: serve a remediation built from the reported field",
+          "status": "Todo"
+        },
+        {
+          "n": 206,
+          "title": "M12.35 — Property keys with tab/newline/CR are rewritten by XML attribute normalization: refuse them in readers, serve the rule",
+          "status": "Todo"
+        },
+        {
+          "n": 207,
+          "title": "M12.36 — Lone-surrogate strings outside process_ir pass plan and fail at apply or uncoded",
+          "status": "Todo"
+        },
+        {
+          "n": 208,
+          "title": "M12.37 — Stored-component readers spend the shared read budget on components the process never consumes",
+          "status": "Todo"
+        },
+        {
+          "n": 209,
+          "title": "M12.38 — Build the PROFILE_MISMATCH stored-link repair text from the stored reader's decision table",
+          "status": "Todo"
+        },
+        {
+          "n": 210,
+          "title": "M12.39 — Derive the listener literal revision rows from a mutation census of the written-listener path",
           "status": "Todo"
         }
       ]
